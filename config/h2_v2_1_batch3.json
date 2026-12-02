@@ -1,0 +1,15 @@
+{
+  "batch_id": "PROSP_BATCH3",
+  "batch_slug": "batch3",
+  "prosp_reference_start": "2026-11-23",
+  "prosp_reference_end": "2026-11-30",
+  "price_target_session": "2026-11-30",
+  "price_run_id": "H2V21_PHASE1_BATCH3_20261201_A2",
+  "expected_input_sha256": "a210bfae4d8fa84c3bd59b318173cde0a7429e2491663e2d5ff77ba8da6aba92",
+  "expected_predictions_sha256": "38ddb556769f5a6ec52882c75daf4460310645b249dc9b71e44eed710ff9bbf3",
+  "expected_model_sha256": "16a74ac113444dc6cc4d2c27c4f01ad1dd1aa462232dc55303677f07a89db087",
+  "expected_none_ensemble_sha256": "61b7fd83d8ebcb019355036061a07a12741e0cf58c7ad6a731078d60c3c90b85",
+  "expected_split_ensemble_sha256": "464d0a922e67bc7296ee1efa4211aff8a74c735e06f215ab17d2d1012dbcdc6a",
+  "expected_split_ticker_count": 103,
+  "parent_snapshot_commit": "091fae23fbf3eed082789fe9d629ad2fdfba99be"
+}
